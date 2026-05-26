@@ -1,0 +1,36 @@
+# Dependency directory
+node_modules/
+
+# Environment variables
+.env
+
+# Package manager files
+package-lock.json
+
+# Build outputs
+/dist/
+/build/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Coverage
+coverage/
+.nyc_output
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# Git history files
+*.orig
+*.rej
+
