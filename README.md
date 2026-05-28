@@ -6,7 +6,7 @@ This software is a URL shortener service. You give it a long URL and it generate
 
 I created this to practice building CRUD APIs, working with MongoDB, handling recursion for collision checking, and using ES6 array methods for data processing. It helped me understand async/await, error handling, and how to structure a Fastify project with separate routes, controllers, and models.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/jVIyRq6IvLQ)
 
 # Development Environment
 
